@@ -404,22 +404,3 @@ body {
 }
 
 
-/* TEMPORARY MOBILE CSS TEST */
-
-@media screen and (max-width: 480px) {
-    .main-card {
-        outline: 4px solid red !important;
-        padding: 10px !important;
-    }
-
-    .logo-wrapper {
-        width: 80px !important;
-        height: 80px !important;
-    }
-
-    .join-button {
-        min-height: 40px !important;
-    }
-}
-
-
