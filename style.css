@@ -252,122 +252,154 @@ body {
 
 /* MOBILE RESPONSIVE */
 
+
+/* COMPACT MOBILE DESIGN */
+
 @media (max-width: 480px) {
 
     .page-container {
-        padding: 30px 28px;
+        padding: 18px 18px;
+        min-height: 100svh;
     }
 
     .main-card {
-        padding: 44px 28px 29px;
-        border-radius: 33px;
+        padding: 30px 18px 20px;
+        border-radius: 25px;
     }
 
     .logo-wrapper {
-        width: 185px;
-        height: 185px;
-        margin-bottom: 38px;
+        width: 125px;
+        height: 125px;
+        margin-bottom: 25px;
+        padding: 4px;
     }
 
     .channel-title {
-        font-size: 26px;
-        letter-spacing: 0.5px;
-        gap: 6px;
+        font-size: 22px;
+        letter-spacing: 0.3px;
+        gap: 5px;
     }
 
     .verified-badge {
-        width: 27px;
-        height: 27px;
+        width: 22px;
+        height: 22px;
     }
 
     .channel-subtitle {
-        font-size: 17px;
-        letter-spacing: 3px;
-        line-height: 1.45;
+        margin-top: 6px;
+        font-size: 13px;
+        letter-spacing: 2px;
+        line-height: 1.4;
     }
 
     .description {
-        margin-top: 27px;
-        margin-bottom: 26px;
-        font-size: 20px;
-        line-height: 1.45;
+        max-width: 100%;
+        margin: 18px auto 17px;
+        font-size: 14px;
+        line-height: 1.4;
     }
 
     .access-pill {
-        padding: 17px 16px;
-        font-size: 18px;
-        border-radius: 19px;
+        padding: 11px 12px;
+        font-size: 12px;
+        border-radius: 12px;
+        letter-spacing: 0.3px;
     }
 
     .join-button {
-        min-height: 80px;
-        margin-top: 36px;
-        gap: 14px;
-        padding: 14px 12px;
+        min-height: 54px;
+        margin-top: 24px;
+        padding: 10px 12px;
+        gap: 12px;
+    }
+
+    .telegram-icon {
+        width: 25px;
+        height: 25px;
     }
 
     .join-text {
-        font-size: 18px;
+        font-size: 15px;
+        letter-spacing: 0;
     }
 
     .footer-divider {
-        margin-top: 35px;
-        margin-bottom: 25px;
+        margin-top: 23px;
+        margin-bottom: 17px;
     }
 
     .ad-manager {
-        gap: 7px;
-        font-size: 13px;
-        letter-spacing: 2px;
+        gap: 6px;
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .shield-icon {
+        width: 15px;
+        height: 15px;
     }
 
     .ad-manager a {
-    font-size: 13px;
-    letter-spacing: 1px;
-    padding: 5px 10px;
-}
+        font-size: 11px;
+        letter-spacing: 0.5px;
+        padding: 4px 8px;
+    }
 
     .disclaimer {
-        margin-top: 21px;
-        font-size: 13px;
-        line-height: 1.55;
+        margin-top: 14px;
+        font-size: 9px;
+        line-height: 1.45;
     }
 }
+
+/* SMALL MOBILE */
 
 @media (max-width: 360px) {
 
     .page-container {
-        padding: 22px 18px;
+        padding: 12px;
     }
 
     .main-card {
-        padding: 35px 19px 25px;
+        padding: 24px 14px 17px;
     }
 
     .logo-wrapper {
-        width: 155px;
-        height: 155px;
-        margin-bottom: 30px;
+        width: 110px;
+        height: 110px;
+        margin-bottom: 21px;
     }
 
     .channel-title {
-        font-size: 23px;
+        font-size: 20px;
     }
 
     .channel-subtitle {
-        font-size: 14px;
-        letter-spacing: 2px;
+        font-size: 11px;
+        letter-spacing: 1.5px;
     }
 
     .description {
-        font-size: 17px;
+        font-size: 13px;
+        margin: 15px auto;
     }
 
     .access-pill {
-        font-size: 15px;
+        font-size: 11px;
+        padding: 10px;
+    }
+
+    .join-button {
+        min-height: 49px;
+        margin-top: 20px;
     }
 
     .join-text {
-        font-size: 16px;
+        font-size: 13px;
+    }
+
+    .disclaimer {
+        font-size: 8px;
     }
 }
+
